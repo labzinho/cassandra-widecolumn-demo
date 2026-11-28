@@ -3751,7 +3751,7 @@ docker compose up -d
 Ou, sem clonar o repositório:
 
 ```sh
-docker run -d --name cassandra-lab -p 8080:8080 --stop-timeout 60 ghcr.io/infobarbosa/cassandra-lab-docker-image:latest
+docker run -d --name cassandra-lab -p 8080:8080 --stop-timeout 60 ghcr.io/labzinho/cassandra-lab-docker-image:latest
 
 ```
 
