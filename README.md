@@ -94,7 +94,7 @@ O laboratório roda em uma instância **AWS EC2** (`t3.large`) criada automatica
 No terminal do CloudShell, execute:
 
 ```sh
-curl -sS https://raw.githubusercontent.com/infobarbosa/cassandra-widecolumn-demo/main/launch-lab.sh | bash
+curl -sS https://raw.githubusercontent.com/labzinho/cassandra-widecolumn-demo/main/launch-lab.sh | bash
 
 ```
 
@@ -151,7 +151,7 @@ As três últimas linhas são as que importam: cada gerador criou a sua keyspace
 ### Verificando o ambiente
 
 ```sh
-curl -sS https://raw.githubusercontent.com/infobarbosa/cassandra-widecolumn-demo/main/scripts/check.sh | bash
+curl -sS https://raw.githubusercontent.com/labzinho/cassandra-widecolumn-demo/main/scripts/check.sh | bash
 
 ```
 
@@ -2308,7 +2308,7 @@ Baixe a aplicação:
 
 ```sh
 # 8.b.1
-curl -sSO https://raw.githubusercontent.com/infobarbosa/cassandra-widecolumn-demo/main/driver_demo.py
+curl -sSO https://raw.githubusercontent.com/labzinho/cassandra-widecolumn-demo/main/driver_demo.py
 
 ```
 
@@ -3633,7 +3633,7 @@ Quando o laboratório tiver terminado de vez, use **Instance state** > **Termina
 
 ### Para onde ir depois
 
-Este laboratório trabalha com base pequena, de propósito: doze mil lançamentos cabem numa partição de dois quilobytes, e o que se aprende aqui é a **forma** da modelagem. O que ela custa em escala é outro assunto — partições de 224 MB, `ReadTimeout` porque a partição não caberia na resposta, 18,5 milhões de registros. Isso está no [cassandra-datamodeling-lab](https://github.com/infobarbosa/cassandra-datamodeling-lab).
+Este laboratório trabalha com base pequena, de propósito: doze mil lançamentos cabem numa partição de dois quilobytes, e o que se aprende aqui é a **forma** da modelagem. O que ela custa em escala é outro assunto — partições de 224 MB, `ReadTimeout` porque a partição não caberia na resposta, 18,5 milhões de registros. Isso está no [cassandra-datamodeling-lab](https://github.com/labzinho/cassandra-datamodeling-lab).
 
 Cluster de verdade — vários nós, `nodetool repair`, consistency level sob falha — tem laboratório próprio, pelos motivos que a seção 2 explica.
 
@@ -3642,7 +3642,7 @@ Cluster de verdade — vários nós, `nodetool repair`, consistency level sob fa
 Antes de qualquer coisa, rode a verificação — ela costuma responder sozinha:
 
 ```sh
-curl -sS https://raw.githubusercontent.com/infobarbosa/cassandra-widecolumn-demo/main/scripts/check.sh | bash
+curl -sS https://raw.githubusercontent.com/labzinho/cassandra-widecolumn-demo/main/scripts/check.sh | bash
 
 ```
 
@@ -3743,7 +3743,7 @@ Baixe o `compose.yaml` numa pasta vazia e inicialize o container:
 
 ```sh
 mkdir cassandra-lab && cd cassandra-lab
-curl -sSO https://raw.githubusercontent.com/infobarbosa/cassandra-widecolumn-demo/main/compose.yaml
+curl -sSO https://raw.githubusercontent.com/labzinho/cassandra-widecolumn-demo/main/compose.yaml
 docker compose up -d
 
 ```
@@ -3751,7 +3751,7 @@ docker compose up -d
 Ou, sem clonar o repositório:
 
 ```sh
-docker run -d --name cassandra-lab -p 8080:8080 --stop-timeout 60 ghcr.io/infobarbosa/cassandra-lab-docker-image:latest
+docker run -d --name cassandra-lab -p 8080:8080 --stop-timeout 60 ghcr.io/labzinho/cassandra-lab-docker-image:latest
 
 ```
 
