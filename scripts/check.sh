@@ -3,7 +3,7 @@
 # Verifica se o ambiente do laboratório está íntegro. Roda no terminal do
 # code-server:
 #
-#   curl -sS https://raw.githubusercontent.com/infobarbosa/cassandra-widecolumn-demo/main/scripts/check.sh | bash
+#   curl -sS https://raw.githubusercontent.com/labzinho/cassandra-widecolumn-demo/main/scripts/check.sh | bash
 #
 # Use este script sempre que uma seção do laboratório não se comportar como o
 # texto descreve: ele diz o que está faltando em vez de deixar você adivinhar.

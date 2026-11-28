@@ -2,7 +2,7 @@
 # ==============================================================================
 # Script de Provisionamento Automático - Laboratório Cassandra Wide-Column Demo
 # Autor: Prof. Barbosa (infobarbosa@gmail.com)
-# Repositório: https://github.com/infobarbosa/cassandra-widecolumn-demo
+# Repositório: https://github.com/labzinho/cassandra-widecolumn-demo
 # ==============================================================================
 
 set -euo pipefail
